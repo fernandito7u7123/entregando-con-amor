@@ -1,0 +1,10 @@
+{
+  "project": "Entregando con amor",
+  "version": "1.0.0",
+  "exported_on": "2026-11-28",
+  "published_url": "https://entregando-con-amor.aminramos17.workers.dev/",
+  "source": "Cloudflare Worker source with editable HTML/auth/API",
+  "private_credentials_included": false,
+  "user_letters_included": false,
+  "source_html_sha256": "eba896eb34cd563fd0a67ed6d27baf016eb100b6293e8f8bd1db5b8deb1c7933"
+}

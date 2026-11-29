@@ -1,0 +1,17 @@
+{
+  "name": "entregando-con-amor",
+  "version": "1.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Cartas digitales editables con fotos, stickers y acceso con Google.",
+  "engines": {
+    "node": ">=24"
+  },
+  "scripts": {
+    "build": "node scripts/build.mjs",
+    "dev": "node scripts/dev.mjs",
+    "start": "node scripts/dev.mjs",
+    "test": "node scripts/test.mjs",
+    "check": "node scripts/test.mjs"
+  }
+}

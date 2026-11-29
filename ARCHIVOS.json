@@ -1,0 +1,125 @@
+{
+  "project": "Entregando con amor",
+  "files": [
+    {
+      "file": ".editorconfig",
+      "bytes": 115,
+      "sha256": "76565420d6347129e8c1b99ae259c764efa836509053365541eacebc5c27e188"
+    },
+    {
+      "file": ".env.example",
+      "bytes": 288,
+      "sha256": "cc9d2c15972f489f713b13c2d6551b3fc56a5a72391d63bd7afeb7f05dbfc60f"
+    },
+    {
+      "file": ".gitattributes",
+      "bytes": 102,
+      "sha256": "f4c49623e447426a0f4c1f23a84f3326c48d82fc90c804dde09e2a074483cc4e"
+    },
+    {
+      "file": ".gitignore",
+      "bytes": 289,
+      "sha256": "de7d5772a0f46cb79b4c5dbfc064e1a9240c224370dc6fbb7e3f7fb075327930"
+    },
+    {
+      "file": "COLABORAR.md",
+      "bytes": 948,
+      "sha256": "6b5b83db7513a6c2ff1f78c199415c81f480e5f5f4d80af317801d91290065fc"
+    },
+    {
+      "file": "CONFIGURACION.md",
+      "bytes": 3238,
+      "sha256": "d9ebe79a2330f61c4286da3cbfe8d075be1447d53c8427f0b1d36f458b75bd00"
+    },
+    {
+      "file": "ENTREGA.json",
+      "bytes": 402,
+      "sha256": "720b92f382a6f831dca333a22f0459d8429c55d6766fc9e0f861935942a75611"
+    },
+    {
+      "file": "GUIA-GITHUB.md",
+      "bytes": 1208,
+      "sha256": "4b8ab073542eb5c9b6b839a42091d4bc55a5f1960adb4e70cb4565588807cec4"
+    },
+    {
+      "file": "README.md",
+      "bytes": 2745,
+      "sha256": "0e1a3a53de692f7a8d0ece924991931cf904f77e4ffa4592621345679feb42ea"
+    },
+    {
+      "file": "cloudflare/deployment.json",
+      "bytes": 633,
+      "sha256": "1131dd1a72d13876a735b3e85dc8116d21f97e4657f62d3de0fee76445c93f80"
+    },
+    {
+      "file": "dist/worker.mjs",
+      "bytes": 5678798,
+      "sha256": "0f2d7ed8193385d71bbbab7eff0472ea8126d0c8231ce6890e656d032e4a7e4d"
+    },
+    {
+      "file": "package.json",
+      "bytes": 429,
+      "sha256": "8eba5a0f9d5cb3c7795b77da08222a34e614b89661480acc76956623ce5dd72c"
+    },
+    {
+      "file": "scripts/build.mjs",
+      "bytes": 732,
+      "sha256": "3e62d1c2f4d23dc87d3393b76a1c6cf1c0e0c0ba230072626012a2a2ec7d2cd8"
+    },
+    {
+      "file": "scripts/check-auth.mjs",
+      "bytes": 7711,
+      "sha256": "285ac1148e95db532103f4957356a4e8a89e1bb0d20b65e9a1a28cab14da8152"
+    },
+    {
+      "file": "scripts/check-cloudflare.mjs",
+      "bytes": 1507,
+      "sha256": "9cc6f94b91dd3d66d32600fd21e56a575375375aea6cc040e8bc157fabe6d420"
+    },
+    {
+      "file": "scripts/check-templates.mjs",
+      "bytes": 18889,
+      "sha256": "98bd5d94b6a83c0bc257eae15c03ad32090fb791fa20c06fb9f3e630cf8bd2ef"
+    },
+    {
+      "file": "scripts/check.mjs",
+      "bytes": 1415,
+      "sha256": "eacfad59e420c35ebc512bbe0c7dec5bc43a4f60dd30a5ae39db9c7087eb936a"
+    },
+    {
+      "file": "scripts/dev.mjs",
+      "bytes": 2389,
+      "sha256": "0c2590c15c53e3b76b83b3217be44185dedc70b7854f7f0c8b34fbb4df7e6bc7"
+    },
+    {
+      "file": "scripts/test.mjs",
+      "bytes": 564,
+      "sha256": "c8a555b859657aa593da4e392084a5cff596b940189af050f75288f785a8b573"
+    },
+    {
+      "file": "vista-previa.html",
+      "bytes": 5651284,
+      "sha256": "eba896eb34cd563fd0a67ed6d27baf016eb100b6293e8f8bd1db5b8deb1c7933"
+    },
+    {
+      "file": "worker/api.js",
+      "bytes": 11286,
+      "sha256": "74a6873b21fe52db6315495d34c3d5073e85a48b443e973be1f4a00e43bedc82"
+    },
+    {
+      "file": "worker/auth.js",
+      "bytes": 8704,
+      "sha256": "17068eac87f6d570e53a13c7246214aee6a9d6fb44cd2462c39ef4b835c3722d"
+    },
+    {
+      "file": "worker/index.js",
+      "bytes": 5678798,
+      "sha256": "0f2d7ed8193385d71bbbab7eff0472ea8126d0c8231ce6890e656d032e4a7e4d"
+    },
+    {
+      "file": "worker/page.html",
+      "bytes": 5651284,
+      "sha256": "eba896eb34cd563fd0a67ed6d27baf016eb100b6293e8f8bd1db5b8deb1c7933"
+    }
+  ]
+}

@@ -1,0 +1,20 @@
+{
+  "provider": "Cloudflare Workers",
+  "worker_name": "entregando-con-amor",
+  "url": "https://entregando-con-amor.aminramos17.workers.dev",
+  "compatibility_date": "2026-11-28",
+  "entrypoint": "dist/worker.mjs",
+  "storage": {
+    "type": "Workers KV",
+    "binding": "LETTERS_KV",
+    "namespace_name": "entregando-con-amor-cartas"
+  },
+  "runtime_variables": [
+    "SUPABASE_URL",
+    "SUPABASE_ANON_KEY",
+    "AUTH_SESSION_SECRET",
+    "AUTH_GOOGLE_ENABLED",
+    "AUTH_FACEBOOK_ENABLED"
+  ],
+  "note": "Referencia de configuración. Las credenciales se guardan en el panel del alojamiento; este JSON no realiza despliegues."
+}

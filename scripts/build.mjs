@@ -1,0 +1,12 @@
+import {readFile,writeFile,mkdir} from 'node:fs/promises';
+import path from 'node:path';
+import {fileURLToPath} from 'node:url';
+const root=path.resolve(path.dirname(fileURLToPath(import.meta.url)),'..');
+const read=name=>readFile(path.join(root,name),'utf8');
+const [page,auth,api]=await Promise.all([read('worker/page.html'),read('worker/auth.js'),read('worker/api.js')]);
+const code='const PAGE='+JSON.stringify(page)+';\n'+auth+'\n'+api;
+await mkdir(path.join(root,'dist'),{recursive:true});
+await writeFile(path.join(root,'worker/index.js'),code);
+await writeFile(path.join(root,'dist/worker.mjs'),code);
+await writeFile(path.join(root,'vista-previa.html'),page);
+console.log('Compilado: dist/worker.mjs y vista-previa.html');

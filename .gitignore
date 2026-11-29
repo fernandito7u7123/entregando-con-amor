@@ -1,0 +1,25 @@
+# Credenciales y datos privados
+.env
+.env.*
+!.env.example
+.dev.vars
+.dev.vars.*
+*.pem
+*.key
+*client_secret*.json
+*oauth*.json
+private/
+.local-data/
+
+# Archivos generados
+node_modules/
+dist/
+worker/index.js
+vista-previa.html
+*.zip
+*.tar.gz
+*.log
+.wrangler/
+.cloudflare/
+.DS_Store
+Thumbs.db
